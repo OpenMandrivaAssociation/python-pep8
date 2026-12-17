@@ -36,7 +36,6 @@ python setup.py install --skip-build --root %{buildroot}
 %{_bindir}/pep8
 #{python_sitelib}/*/*
 #{python_sitelib}/pep8.py
-%{python_sitelib}/pep8-%{version}-py*.*.egg-info/PKG-INFO
 %{python_sitelib}/pep8-%{version}-py*.*.egg-info/
 %{python_sitelib}/pep8.py
 
